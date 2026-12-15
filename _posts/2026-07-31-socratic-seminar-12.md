@@ -6,19 +6,19 @@ title: "Socratic Seminar #12"
 
 ## Event Details
 
-You're invited to BitDevs Kampala July Socratic Seminar! 🎉
-The event will be hosted at **Africa’s Talking Uganda**:
+The July meetup took place at **Africa’s Talking Uganda**:
 
 John Babiiha (Acacia) Avenue, Kampala [Map](https://maps.app.goo.gl/nihbeLcgbeTzYGdV7){:target="_blank"}
 
-**Time:** 5:00PM - 6:30PM
+**Time:** 5:30–7:30 p.m. EAT
 
-[Register for the Meet Up](https://www.clooza.com/en/events/BITDEVSKLA-JUL)
+[Original event listing](https://www.clooza.com/en/events/BITDEVSKLA-JUL)
 
 ### Agenda
 
-- Bitcoin Core in Regtest: Wallets, RPC, and Polar - [Keith](https://github.com/keithunt-35)
-
+- Introductions and a brief explanation of regtest, a local Bitcoin network for testing.
+- [Keith](https://github.com/keithunt-35) led a hands-on session using Bitcoin Core. Participants created wallets, generated addresses, mined blocks on demand, and sent test funds using RPC commands.
+- The group switched to Polar to continue the exercises and helped newcomers generate their first test addresses.
 
 A special thank you to our sponsor [Btrust](http://btrust.tech/) 
 

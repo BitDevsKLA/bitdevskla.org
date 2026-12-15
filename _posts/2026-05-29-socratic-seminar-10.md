@@ -6,18 +6,19 @@ title: "Socratic Seminar #10"
 
 ## Event Details
 
-You're invited to BitDevs Kampala May Socratic Seminar! 🎉
-The event will be hosted at **Africa’s Talking Uganda**:
+The May meetup took place at **Africa’s Talking Uganda**:
 
 John Babiiha (Acacia) Avenue, Kampala [Map](https://maps.app.goo.gl/nihbeLcgbeTzYGdV7){:target="_blank"}
 
-**Time:** 5:00PM - 6:30PM
+**Time:** 5:30–8:00 p.m. EAT
 
-[Register for the Meet Up](https://www.clooza.com/en/events/BITDEVSKLA-MAY)
+[Original event listing](https://www.clooza.com/en/events/BITDEVSKLA-MAY)
 
 ### Agenda
 
-- How Digital Signatures Work in Bitcoin - [Keith](https://github.com/keithunt-35)
+- Introductions and a welcome to the Socratic format.
+- [Keith](https://github.com/keithunt-35) used diagrams and interactive examples to show how SHA-256 and Merkle trees help verify Bitcoin transactions.
+- [Joe](https://github.com/winterrdog) led an open discussion about contributing to Bitcoin Core. How do you find a pull request you can review, and what makes feedback useful?
 
 A special thank you to our sponsor [Btrust](http://btrust.tech/) 
 

@@ -6,21 +6,19 @@ title: "Socratic Seminar #13"
 
 ## Event Details
 
-You're invited to BitDevs Kampala August Socratic Seminar! 🎉
-The event will be hosted at **Africa’s Talking Uganda**:
+The August meetup took place at **Africa’s Talking Uganda**:
 
 John Babiiha (Acacia) Avenue, Kampala [Map](https://maps.app.goo.gl/nihbeLcgbeTzYGdV7){:target="_blank"}
 
-**Time:** 5:30PM - 7:30PM
+**Time:** 5:30–7:30 p.m. EAT
 
-[Register for the Meet Up](https://www.clooza.com/en/events/BITDEVSKLA-AUG)
+[Original event listing](https://www.clooza.com/en/events/BITDEVSKLA-AUG)
 
 ### Agenda
 
-- Introductions, contributor wins and updates
-
-- [A History Lesson on BIP-110 (Reduced Data Temporary Softfork)](https://gist.github.com/drew-coder/643920b72c29b289a57f1bfc7267297d) - [Joe](https://github.com/winterrdog)
-
+- Introductions and contributor updates, including work on Electrum, Polar, and Bitcoin Core.
+- [Joe](https://github.com/winterrdog) walked through the [history and activation attempt of BIP-110](https://gist.github.com/drew-coder/643920b72c29b289a57f1bfc7267297d).
+- Open discussion on block space and how Bitcoin changes its rules. When should a restriction be enforced by consensus, and when should it be left to node policy?
 
 A special thank you to our sponsor [Btrust](http://btrust.tech/) 
 

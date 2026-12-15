@@ -6,20 +6,20 @@ title: "Socratic Seminar #09"
 
 ## Event Details
 
-You're invited to BitDevs Kampala April Socratic Seminar! 🎉
-The event will be hosted at **Africa’s Talking Uganda**:
+The April meetup took place at **Africa’s Talking Uganda**:
 
 John Babiiha (Acacia) Avenue, Kampala [Map](https://maps.app.goo.gl/nihbeLcgbeTzYGdV7){:target="_blank"}
 
-**Time:** 5:00PM - 6:30PM
+**Time:** 5:30–8:00 p.m. EAT
 
-[Register for the Meet Up](https://www.clooza.com/en/events/BITDEVSKLA-APR)
+[Original event listing](https://www.clooza.com/en/events/BITDEVSKLA-APR)
 
 ### Agenda
 
-- How Digital Signatures Work in Bitcoin - [Keith](https://github.com/keithunt-35)
-
-- BlueWallet: Reproducible Builds - [Ojok](https://github.com/ojokne)
+- Introductions and a welcome to the Socratic format.
+- [Keith](https://github.com/keithunt-35) explained how digital signatures authorize Bitcoin transactions.
+- [Emmanuel](https://github.com/ojokne) demonstrated how to compute a downloaded app’s hash and compare it with the hash published by the developer.
+- Open discussion on verifying wallet downloads and using official release sources.
 
 A special thank you to our sponsor [Btrust](http://btrust.tech/) 
 

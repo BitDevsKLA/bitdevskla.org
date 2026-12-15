@@ -4,6 +4,9 @@ layout: default
 
 <section>
   <div class="Post">
+    <a class="Post-back" href="{{ '/events.html' | relative_url }}">
+      <span aria-hidden="true">&larr;</span> Back
+    </a>
     <h1 class="Post-title">{{ page.title }}</h1>
     <div class="Post-info">
       <span>{{ page.date | date_to_string }}</span>
