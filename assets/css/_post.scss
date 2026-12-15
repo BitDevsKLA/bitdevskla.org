@@ -1,6 +1,26 @@
 .Post {
   word-wrap: break-word;
 
+  &-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    margin-bottom: 1rem;
+    color: rgba($font-color, 0.75);
+
+    &:hover,
+    &:focus-visible {
+      color: $font-color;
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $font-color;
+      outline-offset: 2px;
+    }
+  }
+
   &-title {
     margin: 0 0 0.25rem 0;
     font-size: 1.8rem;

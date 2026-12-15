@@ -6,23 +6,19 @@ title: "Socratic Seminar #14"
 
 ## Event Details
 
-You're invited to BitDevs Kampala September Socratic Seminar! 🎉
-The event will be hosted at **Africa’s Talking Uganda**:
+The September meetup took place at **Africa’s Talking Uganda**:
 
 John Babiiha (Acacia) Avenue, Kampala [Map](https://maps.app.goo.gl/nihbeLcgbeTzYGdV7){:target="_blank"}
 
-**Time:** 5:30PM - 7:30PM
+**Time:** 5:30–7:30 p.m. EAT
 
-[Register for the Meet Up](https://www.clooza.com/en/events/BITDEVSKLA-SEPT)
+[Original event listing](https://www.clooza.com/en/events/BITDEVSKLA-SEPT)
 
 ### Agenda
 
-- Introductions, contributor wins and updates
-
-- [Reading the Lightning Whitepaper: Ten Years On](https://claude.ai/artifact/2Dm8fn4DcU9wAAsgqfrpHw) - [Jemimah](https://github.com/Jem256)
-
-
-
+- Introductions and contributor updates.
+- [Jemimah](https://github.com/Jem256) led an [interactive reading of the original Lightning Network paper](https://claude.ai/artifact/2Dm8fn4DcU9wAAsgqfrpHw), covering payment channels, routing, and how channels close.
+- Open discussion on what happens when on-chain fees spike, who supplies channel liquidity for Kampala merchants, and what mobile Lightning wallets ask users to trust.
 
 A special thank you to our sponsor [Btrust](http://btrust.tech/) 
 

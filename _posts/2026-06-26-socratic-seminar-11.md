@@ -6,19 +6,19 @@ title: "Socratic Seminar #11"
 
 ## Event Details
 
-You're invited to BitDevs Kampala June Socratic Seminar! 🎉
-The event will be hosted at **Africa’s Talking Uganda**:
+The June meetup took place at **Africa’s Talking Uganda**:
 
 John Babiiha (Acacia) Avenue, Kampala [Map](https://maps.app.goo.gl/nihbeLcgbeTzYGdV7){:target="_blank"}
 
-**Time:** 5:00PM - 6:30PM
+**Time:** 5:30–8:00 p.m. EAT
 
-[Register for the Meet Up](https://www.clooza.com/en/events/BITDEVSKLA-JUNE)
+[Original event listing](https://www.clooza.com/en/events/BITDEVSKLA-JUNE)
 
 ### Agenda
 
-- Setting up a bitcoin node - [Keith](https://github.com/keithunt-35)
-
+- Introductions and a welcome to the Socratic format.
+- [Keith](https://github.com/keithunt-35) introduced the Bitcoin ecosystem and guided participants through installing and configuring Bitcoin Core on different operating systems.
+- Open discussion on what a full node does, how it validates blocks and transactions, and how developers can use it to experiment.
 
 A special thank you to our sponsor [Btrust](http://btrust.tech/) 
 
